@@ -1,1 +1,2 @@
-Gym Website using HTML , CSS , JS
+Gym Website using HTML , CSS and Javascript
+
